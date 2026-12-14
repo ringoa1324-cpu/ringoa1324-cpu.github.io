@@ -8,7 +8,7 @@ Also replace the placeholder line in ads.txt with the line AdSense gives you.
 import html, json, pathlib
 
 ROOT = pathlib.Path(__file__).parent
-ADSENSE_CLIENT = ""  # e.g. "ca-pub-XXXXXXXXXXXXXXXX"
+ADSENSE_CLIENT = "ca-pub-2080639879176311"
 ADSENSE_SLOT = ""    # e.g. "1234567890"
 SITE_URL = "https://ringoa1324-cpu.github.io/"
 
