@@ -59,7 +59,7 @@ footer a:hover{text-decoration:underline}
 def ad_slot(label):
     if ADSENSE_CLIENT and ADSENSE_SLOT:
         return f'''<div class="ad"><div>広告</div><ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{ADSENSE_SLOT}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>'''
-    return '<div class="ad">PR</div>'
+    return ''  # 自動広告のみ。プレースホルダは表示しない
 
 def head(title, desc):
     adsense = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>' if ADSENSE_CLIENT else "<!-- AdSense: approval code goes here (set ADSENSE_CLIENT in build.py) -->"
