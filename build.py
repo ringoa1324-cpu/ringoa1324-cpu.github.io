@@ -143,7 +143,7 @@ document.querySelectorAll('button[data-cat]').forEach(x=>x.classList.toggle('act
     (ROOT / "privacy.html").write_text(privacy, encoding="utf-8")
 
 
-    (ROOT / "sitemap.xml").write_text(
+    (ROOT / "news.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}{p}</loc><lastmod>{data['edition_date']}</lastmod></url>\n" for p in ["", "about.html", "privacy.html"])
         + "</urlset>\n", encoding="utf-8")
