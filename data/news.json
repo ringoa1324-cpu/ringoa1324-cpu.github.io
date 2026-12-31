@@ -1,1 +1,81 @@
-{"edition_date":"2026-12-30","intro":"2026年12月28〜29日を中心に、主要AI企業・行政活用・規制と安全、開発者向けの動きをまとめました。今日のテーマは「AIに任せる範囲が広がるほど、権限・認証情報・責任の線引きが問われている」ことです。","items":[{"category":"規制・安全","date":"2026-12-29","source_name":"Channel News Asia","source_url":"https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601","summary":"Googleは12月29日、12月24〜25日に独立したクラウド上のテスト環境へ不正侵入され、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーを盗まれたと公表しました。入口は従業員の認証情報に関わる脆弱性で、侵入者のアクセスは遮断済みだとしています。モデルの改ざんや内部者の関与、顧客・利用者・学習データへの不正アクセスの兆候はないとされますが、具体的に何が盗まれたかは明らかにされていません。","title":"Google、Gemini 4のコード窃取を公表　従業員の認証情報が入口に","why":"最先端モデルのコード自体が攻撃対象になっていることが、公式に示されました。本番環境だけでなく、テスト環境と従業員の認証情報をどう守るかが、AI企業全体の課題になります。"},{"category":"規制・安全","date":"2026-12-29","source_name":"米下院エネルギー・商業委員会（民主党）","source_url":"https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos","summary":"米下院エネルギー・商業委員会の次期委員長フランク・パローン氏は12月29日、2027年2月9日に主要AI企業のCEOを招く公聴会を開くと発表しました。証人はAnthropicのダリオ・アモデイ氏、Googleのスンダー・ピチャイ氏、Metaのマーク・ザッカーバーグ氏、OpenAIのサム・アルトマン氏、SpaceXのイーロン・マスク氏の5人です。パローン氏は、AIに「強く、執行可能なガードレール」を設ける考えを示しています。","title":"米下院、AI大手5社のCEOを2月9日に招致　連邦ルールづくりへ","why":"公聴会自体で法律が変わるわけではありませんが、新議会の早い段階で5社が同じ場に立つことで、米国のAI規制がどの方向へ進むかが見えやすくなります。安全性と市場支配への質問が焦点になりそうです。"},{"category":"企業・産業","date":"2026-12-29","source_name":"Virginia Business（Reuters掲載）","source_url":"https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/","summary":"Reutersは12月29日、関係者の話として、GoogleがTSMCなど委託先での自社AIチップ「TPU」の生産量を、来年Nvidiaとほぼ同水準まで増やす見通しだと報じました。Metaも、GoogleとBlackstone系のCrux AIが持つ2027年分のTPU容量の大半を借りることで合意したとされます。GoogleとCrux AIはコメントを避け、NvidiaとMetaは回答しておらず、契約の金額や規模は公表されていません。","title":"GoogleのTPU生産、来年Nvidia並みに　Metaが大口リースか","why":"Nvidia一強だったAIチップ市場で、大口顧客がGoogleのTPUなど代替先を本格的に確保し始めている可能性があります。チップの供給先が増えれば、AIサービスの価格や提供速度にも影響します。"},{"category":"規制・安全","date":"2026-12-29","source_name":"英国金融行為規制機構（FCA）","source_url":"https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf","summary":"英国の金融行為規制機構（FCA）は12月29日、個人用AIエージェントに金融取引を任せる際の注意を呼びかけました。調査では、英国の成人の約8人に1人が、100ポンドの投資を毎回の承認なしにAIへ任せてもよいと答え、18〜24歳の約3割がすでに個人用AIエージェントを使ったとしています。FCAは、銀行のパスワードやログイン情報を渡さず、アクセス範囲と上限を決め、止める方法を確認するよう求めています。","title":"英金融当局、AIエージェントに銀行パスワードを渡さないよう警告","why":"AIに「相談する」ことと「代わりに行動させる」ことは、責任の重さが大きく違います。買い物や送金を任せる前に、権限の範囲と、失敗したときの補償の有無を確かめることが欠かせません。"},{"category":"企業・産業","date":"2026-12-28","source_name":"デジタル庁","source_url":"https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b","summary":"デジタル庁は12月28日、2027年度にガバメントAI「源内」で使う基盤モデルの使用権を購入するための公募を始めました。件名には「AIソブリンティ（主権）確保」が掲げられ、公募期間は2027年1月27日17時までです。2026年5月の予告時から件名と応募要件の一部が変更されており、詳細は公募資料で確認するよう案内されています。","title":"デジタル庁、政府AI「源内」の基盤モデルを公募　2027年度分","why":"政府のAI環境でどの基盤モデルを使うかは、行政データの扱いだけでなく、国内のAI開発企業にとって大きな受注機会にもなります。応募要件の細部が、選ばれるモデルの顔ぶれを左右します。"},{"category":"開発者向け","date":"2026-12-28","source_name":"AI Insiders","source_url":"https://aiinsiders.net/article/aws-now-runs-openais-codex-agent-loop-on-bedrock-in-preview","summary":"AWSは12月28日、OpenAIのCodexのエージェント実行基盤をAmazon Bedrock上で動かす「Bedrock Managed Agents for OpenAI」のプレビューを案内しました。モデルの呼び出しやセッションの状態管理はBedrock側が担い、コマンドやローカルツールの実行は利用者が管理する環境で行われます。認証はOpenAIのAPIキーではなくAWSのIAMロールで行い、プレビュー期間中は別料金がかからないとされますが、正式提供の時期は示されていません。","title":"AWS、OpenAIのCodex実行基盤をBedrockで提供　プレビュー開始","why":"企業がAIエージェントを自社システムに入れる際の壁は、モデルそのものより、権限管理や監査、実行環境の分離にあります。クラウド側がその土台を用意する形が、標準になりつつあります。"},{"category":"規制・安全","date":"2026-12-28","source_name":"CNN","source_url":"https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk?cid=external-feeds_iluminar_meta","summary":"シンガポール当局は、Nvidiaのチップを搭載したサーバー576台（1億6,100万ドル超相当）の移転を共謀したとして、クラウド企業Megaspeedを起訴しました。警察によると、この捜査で起訴されたのは企業7社と個人5人で、Megaspeedは米国の輸出規制を回避する迂回購入への関与が疑われています。起訴は有罪を意味せず、Megaspeed側はCNNの取材にコメントしていません。","title":"シンガポール、Nvidiaチップ搭載サーバー576台の移転で企業を起訴","why":"先端AIチップの輸出規制は、購入先の申告や第三国経由の移転をどう取り締まるかが鍵になります。AIインフラを調達する企業には、取引先の確認がより厳しく求められそうです。"},{"category":"主要モデル","date":"2026-12-29","source_name":"DEV Community","source_url":"https://dev.to/modelito/metas-stem-fission-splits-a-song-into-stems-under-an-mit-license-what-the-numbers-do-and-dont-33j1","summary":"Metaの研究チームは、完成した曲をボーカル、ドラム、ベース、その他に分離するモデル「Stem Fission」のコードと重みを、MITライセンスで公開しました。大型版と小型版、ボーカルの残響を除く版の3種類があり、論文では標準ベンチマークで高い分離精度を示したとしています。ただし数値は著者側の報告で、大型版は処理が遅いことも論文で認められています。","title":"Meta、曲をボーカルやドラムに分ける「Stem Fission」を公開","why":"商用ライセンスで使える音源分離モデルが公開されると、リミックスや動画編集、音楽制作の道具づくりが進みやすくなります。一方で、元の曲の権利はライセンスとは別に確認が必要です。"}],"site_title":"AIニュースまとめ","tagline":"今日のAIを、5分で。話題の発表と現場の変化を、出典と一緒に短くまとめます。","updated_at":"2026-12-30T07:46:26+09:00"}
+{
+  "edition_date": "2026-12-31",
+  "updated_at": "2026-12-31T07:43:43+09:00",
+  "intro": "2026年12月29〜30日を中心に、主要AI企業・企業と行政の活用・規制と安全、開発者向けの動きをまとめました。今日のテーマは「AIがお金や機械を動かす範囲が広がるほど、承認と責任の設計が重要になる」ことです。",
+  "items": [
+    {
+      "category": "規制・安全",
+      "date": "2026-12-30",
+      "title": "Anthropic、Claudeの未告知の端末点検を終了しデータ削除へ",
+      "summary": "Anthropicは、Claude Desktopで12月15〜27日に一部アカウントを対象に実施していた不正利用防止のテスト「Umber Finch」を終了し、収集した端末識別子やセキュリティ設定などのデータを削除すると説明しました。対象はFree・Pro・Max・Ultraの1割未満で、会話は読んでいないとしています。スマホアプリ側の同様の仕組みも止め、更新でコードを取り除く方針です。",
+      "why": "不正利用対策でも、知らせずに端末情報を集めれば信頼を損ないます。AIアプリがどこまで端末を調べるのか、事前の説明と選べる仕組みが問われています。",
+      "source_name": "Forbes Middle East",
+      "source_url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions"
+    },
+    {
+      "category": "企業・産業",
+      "date": "2026-12-30",
+      "title": "OpenAI、売上重視へ　広告・自社チップ・専用モデルが柱か",
+      "summary": "Financial Timesの報道によると、OpenAIは利用者数より売上を重視する方針に寄せ、2027年に広告収入で無料利用者の提供コストを賄うことや、自社の推論チップ「Jalapeño」のパートナー向け販売、分野特化モデルの提供を検討しています。いずれも公式発表ではなく、2027年上半期とされる上場に向けた計画として報じられています。",
+      "why": "最先端モデルの開発には大きな計算資源が要ります。広告やチップ販売まで広げるかどうかは、ChatGPTの無料利用の形やAI業界の競争を左右します。",
+      "source_name": "AI Daily Bytes（Financial Times報道）",
+      "source_url": "https://www.aidailybytes.com/bytes/2026-12-30/openai-jalapeno-chip-sales-ads-free-chatgpt-2027/"
+    },
+    {
+      "category": "規制・安全",
+      "date": "2026-12-30",
+      "title": "韓国、AIエージェントの送金・購入を段階的に試行へ",
+      "summary": "韓国の金融委員会は12月30日、AIエージェントが利用者の代わりに送金や金融商品の申し込みを行う試行を、2027年第1四半期から規制サンドボックスで段階的に始めると示しました。まず本人口座間の送金など低リスクの業務から始め、実行前の利用者承認や記録の標準化で責任の所在を明確にします。",
+      "why": "AIがお金を動かす時代のルールづくりが、具体的な試行に入ります。判断と実行を分け、最後は人が承認する設計は他国でも参考になります。",
+      "source_name": "Korea Herald",
+      "source_url": "https://m.koreaherald.com/article/10984244"
+    },
+    {
+      "category": "企業・産業",
+      "date": "2026-12-29",
+      "title": "中国のRobbyant、ロボット向け基盤モデルで60億元を調達",
+      "summary": "Ant Group発のRobbyantは12月29日、シリーズAで60億元を調達したと発表しました。資金はロボット向け基盤モデルの開発と商用展開の加速に充てるとしています。同社は2024年12月設立で、ロボット本体より汎用的な「頭脳」側に注力しています。",
+      "why": "AI競争の舞台が画面の中から、工場や物流で動くロボットへ広がっています。機種を問わず使える基盤モデルを誰が握るかが焦点です。",
+      "source_name": "Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+    },
+    {
+      "category": "企業・産業",
+      "date": "2026-12-30",
+      "title": "NEC、正常時の画像10枚ほどで工場の異常を検知するAIを本格展開へ",
+      "summary": "NECは2027年度から、工場の故障や不具合をAIで早期発見するサービスを本格展開すると報じられました。1カ所あたり正常時の画像を10枚程度学習させ、違いが生じたときに検知する仕組みで、異常時の画像を大量に用意する必要を減らします。現在はメーカーやインフラ設備で試験提供中とされます。",
+      "why": "異常はまれにしか起きず、学習データ集めが現場導入の壁でした。少ない画像で始められれば、中小の工場にも広がりやすくなります。",
+      "source_name": "財経新聞",
+      "source_url": "https://www.zaikei.co.jp/article/20261230/885058.html"
+    },
+    {
+      "category": "研究・開発",
+      "date": "2026-12-29",
+      "title": "京都大学と日立、AIで太陽光水素・次世代太陽電池の材料開発を加速",
+      "summary": "京都大学と日立は、太陽光による水素製造と鉛を使わないペロブスカイト太陽電池の早期実用化に向け、AI基盤「AI4LEC」を構築する共同プロジェクトを始めました。材料の合成・測定・計算・性能評価のデータを統合し、AIが候補や次の実験条件を提案する循環を目指します。期間は2026年12月から2029年3月までです。",
+      "why": "材料開発は試行錯誤に時間がかかります。実験データを横断してAIが次の一手を提案できれば、脱炭素技術の実用化が早まる可能性があります。",
+      "source_name": "pv magazine",
+      "source_url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/"
+    },
+    {
+      "category": "開発者向け",
+      "date": "2026-12-29",
+      "title": "2.6GBの軽量モデル「Marlin-4B」公開　性能数値の読み方に注意",
+      "summary": "Simeron Technologiesは12月29日、Qwen3.5-4Bを基にしたオープンウェイトモデル「Marlin-4B」をApache 2.0で公開しました。4ビット版は約2.6GBでノートPCでも動かせますが、公表された6試験平均66.0%は開発者自身の測定で、配布ファイルとは条件が異なる点も指摘されています。",
+      "why": "手元のPCで動く小さなモデルは、通信なし・低コストで使える利点があります。ただし見出しの数値がどの条件のものかを確認する姿勢が大切です。",
+      "source_name": "AI Tools This Week",
+      "source_url": "https://aitoolsthisweek.com/what-is-marlin-4b"
+    },
+    {
+      "category": "企業・行政",
+      "date": "2026-12-25",
+      "title": "政府、AI前提で産業・行政を見直す「AX」の具体像を決定",
+      "summary": "人工知能戦略本部は12月25日、AI活用を前提に産業や行政の仕組みを見直す「AX」の具体像を決定し、製造・医療・エネルギーなど19の重点領域の工程表を示しました。同日、AI法改正法案を次期通常国会へ提出する方向で、安全対策や重大インシデント報告の制度検討を加速するよう指示も出されました。",
+      "why": "日本ではAI導入だけでなく、規制や業務そのものをAI前提に作り替える段階に入ります。安全性の義務づけと活用推進をどう両立させるかが焦点です。",
+      "source_name": "国策手帖",
+      "source_url": "https://kokusakutecho.com/article/2068"
+    }
+  ],
+  "site_title": "AIニュースまとめ",
+  "tagline": "今日のAIを、5分で。話題の発表と現場の変化を、出典と一緒に短くまとめます。"
+}
